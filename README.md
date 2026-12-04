@@ -47,6 +47,6 @@ All individual models are trained and tuned strictly on `dev_set.csv` using 5-fo
 
 | Group Member | Assignment | Assigned Modeling Task | Individual Notebook |
 | :--- | :--- | :--- | :--- |
-| Andy Xie | Assignment 1 | Penalized Logistic Regression (Ridge, Lasso, or ElasticNet) & Support Vector Machine (SVM) | *[TBD - add filename]* |
+| Andy Xie | Assignment 1 | Penalized Logistic Regression (Ridge, Lasso, or ElasticNet) & Support Vector Machine (SVM) | `enzhexie_individual_logistic_svm.ipynb` |
 | Luke Brockenberry | Assignment 2 | Two Ensemble Methods: Random Forest (Bagging) & LightGBM (Boosting) | `NOTEBOOKS/lbrocken_individual_ensembles.ipynb` |
 | Max Farnham | Assignment 3 | Neural Network implemented and trained in PyTorch | `NOTEBOOKS/maxfarnham_individual_nn.ipynb` |
