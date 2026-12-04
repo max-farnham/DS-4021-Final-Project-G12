@@ -35,7 +35,7 @@ DS-4021-Final-Project-G12/
 ├── NOTEBOOKS/
 │   ├── descriptive_analysis.ipynb             # Exploratory visualizations and summary statistics
 │   ├── lbrocken_individual_ensembles.ipynb    # Individual modeling notebook - Luke (Assignment 2)
-│   ├── [TBD_andy_notebook.ipynb]              # Individual modeling notebook - Andy (Assignment 1)
+│   ├── enzhexie_individual_logistic_svm.ipynb # Individual modeling notebook - Andy (Assignment 1)
 │   ├── maxfarnham_individual_nn.ipynb         # Individual modeling notebook - Max (Assignment 3)
 │   └── final_evaluation.ipynb                 # Final model training on dev_set & evaluation on reporting_set
 └── OUTPUT/                                    # Saved figures/tables (optional if inline in notebooks)
@@ -47,6 +47,6 @@ All individual models are trained and tuned strictly on `dev_set.csv` using 5-fo
 
 | Group Member | Assignment | Assigned Modeling Task | Individual Notebook |
 | :--- | :--- | :--- | :--- |
-| Andy Xie | Assignment 1 | Penalized Logistic Regression (Ridge, Lasso, or ElasticNet) & Support Vector Machine (SVM) | `enzhexie_individual_logistic_svm.ipynb` |
+| Andy Xie | Assignment 1 | Ridge Logistic Regression & Linear Support Vector Machine (SVM) | `NOTEBOOKS/enzhexie_individual_logistic_svm.ipynb` |
 | Luke Brockenberry | Assignment 2 | Two Ensemble Methods: Random Forest (Bagging) & LightGBM (Boosting) | `NOTEBOOKS/lbrocken_individual_ensembles.ipynb` |
 | Max Farnham | Assignment 3 | Neural Network implemented and trained in PyTorch | `NOTEBOOKS/maxfarnham_individual_nn.ipynb` |
