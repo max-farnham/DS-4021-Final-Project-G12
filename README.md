@@ -22,7 +22,7 @@ This repository contains the data, notebooks, outputs, and report for our DS 402
   * `torch` / `PyTorch` (2.14.1)
 * **Notes:**
   * The individual notebooks were run in separate Colab sessions. Andy's notebook ran on Python 3.12.16 with scikit-learn 1.8.0, NumPy 2.3.5, and matplotlib 3.10.8.
-  * The descriptive analysis, final evaluation, and neural network notebooks load the data from this repository's raw GitHub URL (the repository must be public) and fall back to a local `Data/` folder. Luke's notebook expects `dev_set.csv` in its working directory, so copy it from `Data/` before running it.
+  * The descriptive analysis, final evaluation, and neural network notebooks load the data from this repository's raw GitHub URL and fall back to a local `Data/` folder. Luke's notebook expects `dev_set.csv` in its working directory, so copy it from `Data/` before running it.
 
 ### Section 2: Map of Documentation
 
