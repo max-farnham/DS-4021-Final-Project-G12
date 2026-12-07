@@ -2,7 +2,7 @@
 
 **Project Goal:** Evaluate whether machine learning models trained only on self-reported survey data from the CDC 2015 BRFSS dataset (without lab measurements) can accurately identify U.S. adults who have diabetes.
 
-**Group Members:** Max Farnham, Luke Brockenberry, Andy Xie
+**Group Members:** Luke Brockenberry, Max Farnham, Andy Xie
 
 ## Repository Contents
 This repository contains the data, notebooks, outputs, and report for our DS 4021 final project. The `Data` folder holds the training and reporting sets, the `NOTEBOOKS` folder holds the descriptive analysis, the three individual modeling notebooks, and the final reporting-set evaluation, the `OUTPUT` folder holds saved tables and figures, and `final_report.pdf` summarizes the results.
