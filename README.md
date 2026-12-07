@@ -1,6 +1,6 @@
 # DS 4021 Final Project - Group 12
 
-**Project Goal:** Evaluate whether machine learning models trained only on self-reported survey data from the CDC 2015 BRFSS dataset (without lab measurements) can accurately identify U.S. adults who have diabetes or prediabetes.
+**Project Goal:** Evaluate whether machine learning models trained only on self-reported survey data from the CDC 2015 BRFSS dataset (without lab measurements) can accurately identify U.S. adults who have diabetes.
 
 **Group Members:** Max Farnham, Luke Brockenberry, Andy Xie
 
@@ -53,3 +53,5 @@ All individual models are trained and tuned strictly on `dev_set.csv` using 5-fo
 | Andy Xie | Assignment 1 | Ridge Logistic Regression & Linear Support Vector Machine (SVM) | `NOTEBOOKS/enzhexie_individual_logistic_svm.ipynb` |
 | Luke Brockenberry | Assignment 2 | Two Ensemble Methods: Random Forest (Bagging) & LightGBM (Boosting) | `NOTEBOOKS/lbrocken_individual_ensembles.ipynb` |
 | Max Farnham | Assignment 3 | Neural Network implemented and trained in PyTorch | `NOTEBOOKS/maxfarnham_individual_nn.ipynb` |
+
+**Note on Target Label Definition:** The Kaggle documentation for `diabetes_binary_health_indicators_BRFSS2015.csv` describes class `1` as combining prediabetes and diabetes, which is reflected in our prerequisite document and the Assignment 1 and Assignment 3 notebooks (left unmodified to match the Canvas submissions). Cross-checking the class counts against the 3-class BRFSS file (213,703 no diabetes, 4,631 prediabetes, 35,346 diabetes) confirmed that class `1` actually contains diabetes only (35,346 rows, 13.93%), with prediabetes folded into class `0` (218,334 rows, 86.07%), so the final report and group notebooks use this verified definition.
