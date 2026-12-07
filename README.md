@@ -41,7 +41,8 @@ DS-4021-Final-Project-G12/
 │   ├── enzhexie_individual_logistic_svm.ipynb # Individual modeling notebook - Andy (Assignment 1)
 │   ├── maxfarnham_individual_nn.ipynb         # Individual modeling notebook - Max (Assignment 3)
 │   └── final_evaluation.ipynb                 # Final model training on dev_set & evaluation on reporting_set
-└── OUTPUT/                                    # Saved figures/tables (optional if inline in notebooks)
+├── OUTPUT/
+    │   └── nn_cv_results.csv                  # Cross-validation results of the neural network (all 8 configurations)
 ```
 
 ### Section 3: Group Member Responsibilities
